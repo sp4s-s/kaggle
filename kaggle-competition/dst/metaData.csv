@@ -1,0 +1,10 @@
+Column Name,Description,Type
+ID,Unique identifier for each example,Integer
+TimeSpentAlone,Average hours per day the individual spends alone,Float
+StageFear,Whether the person has stage fear (Yes/No),Categorical
+SocialEventsAttendance,Average number of social events attended monthly,Integer
+OutdoorFrequency,How often the person goes outside,Categorical
+EnergyDrain,Does the person feel drained after socializing (Yes/No),Categorical
+FriendsCircleSize,Number of close friends,Integer
+OnlinePostingFreq,Weekly frequency of online posts,Integer
+Interaction Profile,Target variable: Reflective or Expressive,Categorical
